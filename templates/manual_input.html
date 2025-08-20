@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Success Prediction</title>
+</head>
+<body>
+    <h2>Enter Ratings and Text Rating</h2>
+    <form action="/predict_manual" method="POST">
+        <label>Ratings_:</label><input type="number" name="Ratings_" step="0.1" required><br>
+        <label>Ratings.1:</label><input type="number" name="Ratings.1" step="0.1" required><br>
+        <label>Ratings:</label><input type="number" name="Ratings" step="0.1" required><br>
+        <label>Ratings.2:</label><input type="number" name="Ratings.2" step="0.1" required><br>
+        <label>Text_Rating:</label><input type="text" name="Text_Rating" required><br>
+        <button type="submit">Predict</button>
+    </form>
+</body>
+</html>
